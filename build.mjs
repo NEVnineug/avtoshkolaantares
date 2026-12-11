@@ -238,7 +238,8 @@ function head(meta, root) {
     sameAs: SOCIALS.slice(1).map((s) => s[0]),
     ...(meta.ld || {}),
   };
-  return `<meta charset="utf-8">
+  const base = meta.dynamicBase ? `\n<script>document.write('<base href="'+(location.hostname.endsWith('github.io')?'/'+location.pathname.split('/')[1]+'/':'/')+'">')</script>` : '';
+  return `<meta charset="utf-8">${base}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(meta.title)}</title>
 <meta name="description" content="${esc(meta.description)}">
@@ -282,7 +283,7 @@ for (const file of pages) {
   const meta = JSON.parse(m[1]);
   src = src.slice(m[0].length);
   const depth = meta.path.split('/').filter(Boolean).length;
-  const root = meta.root || (depth ? '../'.repeat(depth) : './');
+  const root = meta.root !== undefined ? meta.root : (depth ? '../'.repeat(depth) : './');
 
   let html = `<!DOCTYPE html>
 <html lang="uk">
