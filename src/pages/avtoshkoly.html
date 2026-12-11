@@ -1,0 +1,56 @@
+<!--meta {
+  "key": "schools",
+  "path": "/avtoshkoly/",
+  "title": "Автошколи «Антарес»: адреси та телефони філій у 57 містах України",
+  "description": "Адреси, телефони та розклад занять усіх філій мережі автошкіл «Антарес». Знайдіть найближчу автошколу у своєму місті та запишіться на навчання."
+} -->
+
+<section class="hero page-hero" aria-labelledby="dir-title">
+  <div class="container">
+    <div class="hero__grid">
+      <div class="hero__content">
+        <nav aria-label="Хлібні крихти"><ol class="breadcrumbs reveal"><li><a href="{{root}}">Головна</a></li><li aria-current="page">Автошколи</li></ol></nav>
+        <h1 class="reveal" id="dir-title" style="--d:.05s">Автошколи «Антарес» <span class="mark">поруч з вами</span></h1>
+        <p class="lead hero__lead reveal" style="--d:.1s">{{branchCount}} {{branchesWord}} у {{cityCount}} містах України. Знайдіть свою адресу, зателефонуйте у філію або перегляньте розклад занять.</p>
+        <div class="finder reveal" style="--d:.15s">
+          <label class="finder__label" for="dir-search">Місто, вулиця або номер телефону</label>
+          <div class="finder__box">
+            {{i:search}}
+            <input class="finder__input" id="dir-search" type="search" autocomplete="off" spellcheck="false" placeholder="Вулиця або місто" data-dir-search>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual reveal" style="--d:.15s">
+        <!-- @constellation -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:clamp(2rem,1.5rem + 2vw,3.5rem)" aria-label="Перелік філій">
+  <div class="container dir-layout">
+    <aside class="dir-nav">
+      <!-- @alpha -->
+      <div class="dir-nav__extra" style="display:grid;gap:1rem">
+        <p class="muted" style="font-size:.9rem" data-dir-count aria-live="polite">Показано {{cityCount}} міст · {{branchCount}} філій</p>
+        <a class="tile tile--dark" href="https://avtoshkolaantares.online/" rel="noopener" style="min-height:0;padding:1.4rem">
+          <span class="tile__icon" style="width:46px;height:46px">{{i:laptop}}</span>
+          <h3 style="font-size:1.15rem">Немає філії поруч?</h3>
+          <p style="font-size:.9rem">Спробуйте навчання онлайн — з будь-якого міста.</p>
+          <span class="link-arrow" style="color:#fff">Навчання онлайн {{i:arrow-ur}}</span>
+        </a>
+        <a class="btn btn--primary btn--block" href="#zapys">Залишити заявку</a>
+      </div>
+    </aside>
+    <div class="dir-list" data-dir-list>
+      <!-- @directory -->
+      <div class="dir-empty" data-dir-empty hidden>
+        <h2 class="h3" style="margin-bottom:.5rem">Нічого не знайдено</h2>
+        <p class="muted" style="margin-bottom:1.25rem">Перевірте написання або оберіть місто зі списку. У вашому місті ще немає філії? Спробуйте онлайн-навчання.</p>
+        <a class="btn btn--dark" href="https://avtoshkolaantares.online/" rel="noopener">Навчання онлайн {{i:arrow-ur}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- @lead {"noCities": true, "title": "Не впевнені, яку філію обрати? <span class=\"mark\">Підкажемо</span>", "text": "Залиште заявку — і автошкола «Антарес» допоможе обрати найзручнішу філію та розповість про умови навчання."} -->

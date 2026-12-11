@@ -1,0 +1,1400 @@
+[
+ {
+  "city": "Запоріжжя",
+  "url": "avtoshkola.zp.ua",
+  "branches": [
+   {
+    "url": "avtoshkola.zp.ua/contacts/pr-sobornyiy-133",
+    "title": "пр. Соборний, 133",
+    "lat": "47.83766763229053",
+    "lng": "35.14069923331071",
+    "phone1": "(098) 677-74-53",
+    "phone2": "(050) 677-74-53"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-zestafonska-22",
+    "title": "вул. Зестафонська, 22",
+    "lat": "47.881390557512",
+    "lng": "35.01827810050449",
+    "phone1": "(099)317-83-53",
+    "phone2": "(068)324-65-02"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-shchaslyva-9",
+    "title": "вул. Щаслива, 9",
+    "lat": "47.87601388565679",
+    "lng": "35.05382984860325",
+    "phone1": "(093)856-25-47",
+    "phone2": "(067)720-37-25"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-ievropeiyska-16",
+    "title": "вул. Європейська, 16",
+    "lat": "47.781507143683626",
+    "lng": "35.21664554232828",
+    "phone1": "(098) 437-11-10",
+    "phone2": "(066) 437-11-10"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-entuziastiv-9",
+    "title": "вул. Ентузіастів, 9",
+    "lat": "47.81001375507717",
+    "lng": "35.04577795381822",
+    "phone1": "(096) 677-74-59",
+    "phone2": "(050) 677-74-59"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-rubana-23a",
+    "title": "вул. Рубана 23а",
+    "lat": "47.83415343499565",
+    "lng": "35.01564572884391",
+    "phone1": "(097) 402-10-20",
+    "phone2": "(066) 402-10-20"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-sytova-7",
+    "title": "вул. Ситова, 7",
+    "lat": "47.786159941296695",
+    "lng": "35.22186054232829",
+    "phone1": "(050) 833-69-69",
+    "phone2": "(097) 833-59-59"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-heroyiv-93-yi-bryhady-15",
+    "title": "вул. Героїв 93-ї бригади 15",
+    "lat": "47.82301312615793",
+    "lng": "35.042225",
+    "phone1": "(050) 087-38-88",
+    "phone2": "(096) 449-61-50"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-leonida-zhabotynskoho-39",
+    "title": "вул. Леоніда Жаботинского 39",
+    "lat": "47.841818426744474",
+    "lng": "35.129114542327976",
+    "phone1": "(095) 041-00-42",
+    "phone2": "(096) 041-00-41"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-ordzhonikidze-57",
+    "title": "вул. Павлокічкаська, 57",
+    "lat": "47.894169617928085",
+    "lng": "35.16122045767204",
+    "phone1": "(068) 178-01-01",
+    "phone2": "(066) 178-01-01"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-bocharova-1",
+    "title": "вул. Бочарова 1",
+    "lat": "47.84296924298202",
+    "lng": "35.226166",
+    "phone1": "(066) 455-55-96",
+    "phone2": "(096) 455-55-97"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-petra-sahaiydachnoho-5",
+    "title": "вул. Петра Сагайдачного, 5",
+    "lat": "47.88342063738922",
+    "lng": "35.071931",
+    "phone1": "(099) 204-20-10",
+    "phone2": "(098) 204-20-10"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/vul-volodymyra-ukrayintsya-4",
+    "title": "вул. Володимира Українця, 4",
+    "lat": "47.78481347595681",
+    "lng": "35.184028",
+    "phone1": "(050) 511-11-75",
+    "phone2": "(098) 511-11-76"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/pr-sobornyiy-177-tts-fortuna",
+    "title": "пр. Соборний, 177, ТЦ ФОРТУНА",
+    "lat": "47.8568822403165",
+    "lng": "35.10491502097172",
+    "phone1": "(066)82-94-786",
+    "phone2": "(097)64-64-955"
+   },
+   {
+    "url": "avtoshkola.zp.ua/contacts/pr-sobornyiy-51",
+    "title": "пр. Соборний, 51",
+    "lat": "47.81756385024017",
+    "lng": "35.175047592275185",
+    "phone1": "(096) 722-00-22",
+    "phone2": "(050) 683-88-12"
+   }
+  ]
+ },
+ {
+  "city": "Дніпро",
+  "url": "autocourses.dp.ua",
+  "branches": [
+   {
+    "url": "autocourses.dp.ua/contacts/vulytsya-kalynova-53",
+    "title": "вулиця Калинова, 53",
+    "lat": "48.51455399998524",
+    "lng": "35.05774474495926",
+    "phone1": "(097) 604-27-72",
+    "phone2": "(095) 604-27-72"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/zh-m-pokrovskyiy-5v",
+    "title": "Ж/м Покровський, 5В",
+    "lat": "48.48472478945539",
+    "lng": "34.92026445782801",
+    "phone1": "(097)441-95-95",
+    "phone2": "(066)441-95-95"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/vul-kosmonavtiv-5",
+    "title": "Вул. Космонавтів, 5",
+    "lat": "48.413500274511605",
+    "lng": "35.132003457670926",
+    "phone1": "(066)926-00-04",
+    "phone2": "(068)926-00-04"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/pr-ivana-mazepy-49",
+    "title": "Пр. Івана Мазепи, 49",
+    "lat": "48.46272678932524",
+    "lng": "34.971926035092594",
+    "phone1": "(096)135-000-6",
+    "phone2": "(050)135-000-6"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/pr-heroyiv-11l--zh-m-peremoha-",
+    "title": "Пр. Героїв, 11л (ж/м Перемога)",
+    "lat": "48.41718478763204",
+    "lng": "35.06182783923095",
+    "phone1": "(095)659-83-83",
+    "phone2": "(098)659-83-83"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/vul-kalynova-8",
+    "title": "вул. Калинова, 8",
+    "lat": "48.511409703956545",
+    "lng": "35.080768456636015",
+    "phone1": "(097)441-84-84",
+    "phone2": "(066)441-84-84"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/donetske-shose-14/",
+    "title": "м. Дніпро, Донецьке Шосе, 14",
+    "lat": "48.51011449009761",
+    "lng": "34.99327498976809",
+    "phone1": "(096)415-47-74",
+    "phone2": "(095)415-47-74"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/vul-mykoly-mihnovskoho-8",
+    "title": "вул. Миколи Міхновського, 8",
+    "lat": "48.52649809444431",
+    "lng": "35.02553059506417",
+    "phone1": "(096)658-96-96",
+    "phone2": "(095)658-96-96"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/vul-nezalezhnosti-24",
+    "title": "вул. Незалежності, 24",
+    "lat": "48.432074121573216",
+    "lng": "35.00520308465817",
+    "phone1": "(098)555-69-11",
+    "phone2": "(050)929-17-29"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/vul--sonyachna-naberezhna-2",
+    "title": "Вул.  Сонячна Набережна, 2",
+    "lat": "48.48418079764398",
+    "lng": "35.063781084656775",
+    "phone1": "(066)137-96-69",
+    "phone2": "(068)137-96-69"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/panikahy-15--tts-terra-",
+    "title": "Панікахи, 15 (ТЦ Терра)",
+    "lat": "48.40100260790167",
+    "lng": "35.03260432783442",
+    "phone1": "(096)02-68-111",
+    "phone2": "(095)02-68-111"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/pl-ievropeiyska-1d--tts-ievropa-",
+    "title": "пл. Європейська, 1Д (ТЦ Європа)",
+    "lat": "48.465882649985936",
+    "lng": "35.0467433393693",
+    "phone1": "(075)302-93-83",
+    "phone2": "(097)302-93-83"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/pr-bohdana-hmelnytskoho-118d--tts-terra-",
+    "title": "пр. Богдана Хмельницького, 118Д (ТЦ Терра)",
+    "lat": "48.40762866551323",
+    "lng": "35.00005134029857",
+    "phone1": "(075)406-53-43",
+    "phone2": "(068)406-53-43"
+   },
+   {
+    "url": "autocourses.dp.ua/contacts/prospekt-nauky-24",
+    "title": "проспект Науки, 24",
+    "lat": "48.447860870176385",
+    "lng": "35.05691878945376",
+    "phone1": "(066)346-84-84",
+    "phone2": "(098)346-84-84"
+   }
+  ]
+ },
+ {
+  "city": "Рівне",
+  "url": "autodriver.rv.ua",
+  "branches": [
+   {
+    "url": "autodriver.rv.ua/contacts/vul-stepana-bandery-41-prymishchennya-101",
+    "title": "вул. Степана Бандери, 41, приміщення 101",
+    "lat": "50.61302967859719",
+    "lng": "26.262916301708657",
+    "phone1": "(097) 672-51-15",
+    "phone2": "(095) 672-51-15"
+   },
+   {
+    "url": "autodriver.rv.ua/contacts/vul-soborna-17",
+    "title": "вул. Соборна, 17",
+    "lat": "50.61861912940666",
+    "lng": "26.252688581824014",
+    "phone1": "(068)367-86-96",
+    "phone2": "(075)367-86-96"
+   },
+   {
+    "url": "autodriver.rv.ua/contacts/vul-bohoyavlensku-5",
+    "title": "вул. Богоявленську, 5",
+    "lat": "50.63182445543081",
+    "lng": "26.269093707688153",
+    "phone1": "(097) 528-95-59",
+    "phone2": "(095) 528-95-59"
+   }
+  ]
+ },
+ {
+  "city": "Хмельницький",
+  "url": "autodriver.km.ua",
+  "branches": [
+   {
+    "url": "autodriver.km.ua/contacts/vul-lvivske-shose-31-1",
+    "title": "вул. Львівське шосе, 31/1",
+    "lat": "49.41564632208036",
+    "lng": "26.956936999965514",
+    "phone1": "(068) 466 54 53",
+    "phone2": "(095) 466 54 53"
+   },
+   {
+    "url": "autodriver.km.ua/contacts/vul-soborna-27",
+    "title": "вул. Соборна, 27",
+    "lat": "49.42495836792569",
+    "lng": "26.981344617309126",
+    "phone1": "(096) 482 68 86",
+    "phone2": "(099) 482 68 86"
+   },
+   {
+    "url": "autodriver.km.ua/contacts/vul-panasa-myrnoho-19-a-prym-83",
+    "title": "вул. Панаса Мирного 19-А, прим. 83",
+    "lat": "49.44895827281475",
+    "lng": "27.00861009641687",
+    "phone1": "(096) 418-77-17",
+    "phone2": "(095) 418-77-17"
+   }
+  ]
+ },
+ {
+  "city": "Тернопіль",
+  "url": "autodriver.te.ua",
+  "branches": [
+   {
+    "url": "autodriver.te.ua/contacts/vul-ruska-8-prym-57/",
+    "title": "вул. Руська 8, прим. 57",
+    "lat": "49.5501831518256",
+    "lng": "25.585089753609207",
+    "phone1": "(095)907-65-63",
+    "phone2": "(097)907-65-63"
+   },
+   {
+    "url": "autodriver.te.ua/contacts/vulyczya-15-kvitnya/",
+    "title": "Вул. 15-го Квітня, буд. 7",
+    "lat": "49.55904785896886",
+    "lng": "25.64078695126435",
+    "phone1": "(096)172-54-45",
+    "phone2": "(095)172-54-45"
+   },
+   {
+    "url": "autodriver.te.ua/contacts/vul-trolejbusna-17/",
+    "title": "вул. Громницького , 6",
+    "lat": "49.54741949834063",
+    "lng": "25.56188541623144",
+    "phone1": "(097)731-29-92",
+    "phone2": "(099)731-29-92"
+   }
+  ]
+ },
+ {
+  "city": "Кропивницький",
+  "url": "autodriver.kr.ua",
+  "branches": [
+   {
+    "url": "autodriver.kr.ua/contacts/vul-komarova-27-21/",
+    "title": "вул. Любомира Гузара, 27/21",
+    "lat": "48.5009904",
+    "lng": "32.242973",
+    "phone1": "+38 (097) 694-56-65",
+    "phone2": "+38 (099) 226-90-96"
+   },
+   {
+    "url": "autodriver.kr.ua/contacts/vulyczya-kosmonavta-popova-9/",
+    "title": "вул. Незалежності, 9",
+    "lat": "48.4957025341285",
+    "lng": "32.20870931584719",
+    "phone1": "+38 (097) 257-65-56",
+    "phone2": "+38 (099) 257-65-56"
+   },
+   {
+    "url": "autodriver.kr.ua/contacts/vulyczya-velyka-perspektyvna/",
+    "title": "вул. Велика Перспективна 18/14",
+    "lat": "48.51430307159871",
+    "lng": "32.269576058106345",
+    "phone1": "+38 (066) 006 08 04",
+    "phone2": "+38 (097) 006 08 04"
+   }
+  ]
+ },
+ {
+  "city": "Одеса",
+  "url": "autodriver.od.ua",
+  "branches": [
+   {
+    "url": "autodriver.od.ua/contacts/vul-kosmonavtov-36/",
+    "title": "просп. Князя Ярослава Мудрого, 1/3А",
+    "lat": "46.39918295365904",
+    "lng": "30.730166659637668",
+    "phone1": "(097)968-38-83",
+    "phone2": "(099)968-38-83"
+   },
+   {
+    "url": "autodriver.od.ua/contacts/m-odesa-vul-saharova-akademika-bud-1b-2/",
+    "title": "вул. Артура Савельєва, 9",
+    "lat": "46.439042",
+    "lng": "30.752081",
+    "phone1": "(096)916-34-43",
+    "phone2": "(066)916-34-43"
+   },
+   {
+    "url": "autodriver.od.ua/contacts/ulycza-kanatnaya/",
+    "title": "Вулиця Канатна 102А",
+    "lat": "46.460950",
+    "lng": "30.744989",
+    "phone1": "(095)697-93-93",
+    "phone2": "(068)697-93-93"
+   },
+   {
+    "url": "autodriver.od.ua/contacts/prosp-knyazya-volodymyra-velykoho-98",
+    "title": "просп. Князя Володимира Великого, 98",
+    "lat": "46.580853183367736",
+    "lng": "30.78495519826933",
+    "phone1": "(068) 149-25-24",
+    "phone2": "(075) 149-25-24"
+   }
+  ]
+ },
+ {
+  "city": "Суми",
+  "url": "autodriver.sm.ua",
+  "branches": [
+   {
+    "url": "autodriver.sm.ua/contacts/pros-kurskyj-121d/",
+    "title": "пр. Перемоги, 121Д",
+    "lat": "50.9425534795463",
+    "lng": "34.77649951574922",
+    "phone1": "(097) 40-17-997",
+    "phone2": "(095) 40-17-997"
+   },
+   {
+    "url": "autodriver.sm.ua/contacts/prospekt-m-lushpy-41-tcz-atrium/",
+    "title": "пр. М.Лушпи, 41 (ТЦ “Атріум”)",
+    "lat": "50.91594267954237",
+    "lng": "34.82702511574833",
+    "phone1": "(097) 354-89-98",
+    "phone2": "(095) 354-89-98"
+   },
+   {
+    "url": "autodriver.sm.ua/contacts/vulyczya-kooperatyvna/",
+    "title": "Вул. Нижньовоскресенська 19, офіс 210",
+    "lat": "50.91273396182857",
+    "lng": "34.79686681521003",
+    "phone1": "(099) 178 07 08",
+    "phone2": "(068) 178 07 08"
+   },
+   {
+    "url": "autodriver.sm.ua/contacts/vul-harkivska-100",
+    "title": "вул. Харківська, 100",
+    "lat": "50.89490381350766",
+    "lng": "34.83570556839982",
+    "phone1": "(096) 478-42-24",
+    "phone2": "(095) 478-42-24"
+   }
+  ]
+ },
+ {
+  "city": "Кривий Ріг",
+  "url": "antares.kr.ua",
+  "branches": [
+   {
+    "url": "antares.kr.ua/contacts/pr-pivdennyj-16/",
+    "title": "пр. Південний, 16",
+    "lat": "47.83758379322221",
+    "lng": "33.34673899662599",
+    "phone1": "(096) 642-68-86",
+    "phone2": "(099) 642-68-86"
+   },
+   {
+    "url": "antares.kr.ua/contacts/vul-stasova-7/",
+    "title": "вул. Стасова , 7",
+    "lat": "48.02905082047843",
+    "lng": "33.4731844966372",
+    "phone1": "(097) 173-30-06",
+    "phone2": ""
+   },
+   {
+    "url": "antares.kr.ua/contacts/prospekt-gagarina-17/",
+    "title": "проспект Університетський, 17",
+    "lat": "47.91044224916304",
+    "lng": "33.39732649848185",
+    "phone1": "(096) 168-45-54",
+    "phone2": "(099) 168-45-54"
+   },
+   {
+    "url": "antares.kr.ua/contacts/vul-generala-radiyevskogo-1a-tk-saksaganskyj/",
+    "title": "вул. Генерала Радієвського, 1а (ТК “Саксаганський”)",
+    "lat": "47.945165703821296",
+    "lng": "33.42622628128839",
+    "phone1": "(096) 750-03-30",
+    "phone2": "(095) 750-03-30"
+   },
+   {
+    "url": "antares.kr.ua/contacts/vul-pokrovska-28--mkrn-iuvileiynyiy-",
+    "title": "Вул. Покровська 28 (мкрн. Ювілейний)",
+    "lat": "47.963616952503166",
+    "lng": "33.43323719596804",
+    "phone1": "(068) 662-04-40",
+    "phone2": "(066) 662-04-40"
+   },
+   {
+    "url": "antares.kr.ua/contacts/prospekt-poshtovyiy-39ofis-8",
+    "title": "проспект Поштовий 39,офіс 8",
+    "lat": "47.905866508912425",
+    "lng": "33.34820733975968",
+    "phone1": "(068) 043-8778",
+    "phone2": "(050) 043-8778"
+   },
+   {
+    "url": "antares.kr.ua/contacts/vul-botanichna-bud7",
+    "title": "вул. Ботанічна, буд.7",
+    "lat": "48.14617842644651",
+    "lng": "33.58815099748316",
+    "phone1": "(096) 260-47-43",
+    "phone2": "(075) 260-47-43"
+   },
+   {
+    "url": "antares.kr.ua/contacts/vul-almazna-bud-21v",
+    "title": "вул. Алмазна, буд. 21В",
+    "lat": "47.89960421377339",
+    "lng": "33.295590256966435",
+    "phone1": "(068) 306-43-63",
+    "phone2": "(075) 306-43-63"
+   },
+   {
+    "url": "antares.kr.ua/contacts/4-iy-zarichnyiy-mikroraiyon-32",
+    "title": "4-й Зарічний мікрорайон, 32",
+    "lat": "47.99808448074832",
+    "lng": "33.479953692722646",
+    "phone1": "(097) 294-76-77",
+    "phone2": "(075) 294-76-77"
+   }
+  ]
+ },
+ {
+  "city": "Черкаси",
+  "url": "autodriver.ck.ua",
+  "branches": [
+   {
+    "url": "autodriver.ck.ua/contacts/vul-baiydy-vyshnevetskoho-34",
+    "title": "вул. Байди Вишневецького 34",
+    "lat": "49.44536212217652",
+    "lng": "32.058935457671126",
+    "phone1": "(096)5447887",
+    "phone2": "(050)5447887"
+   },
+   {
+    "url": "autodriver.ck.ua/contacts/vul-sinna-1",
+    "title": "вул. Сінна, 1",
+    "lat": "49.42180814102324",
+    "lng": "32.108200597085535",
+    "phone1": "066 6900440",
+    "phone2": "068 6900440"
+   },
+   {
+    "url": "autodriver.ck.ua/contacts/prospekt-peremohy-25-2",
+    "title": "проспект Перемоги 25/2",
+    "lat": "49.425530187183874",
+    "lng": "32.010860828835355",
+    "phone1": "097-932-12-21",
+    "phone2": "095-932-12-21"
+   }
+  ]
+ },
+ {
+  "city": "Олександрія",
+  "url": "antaresolx.kr.ua",
+  "branches": [
+   {
+    "url": "antaresolx.kr.ua/contacts/prsobornyiy-b97",
+    "title": "пр.Соборний, б.97",
+    "lat": "48.66005903394143",
+    "lng": "33.11973408466006",
+    "phone1": "(097)732-08-07",
+    "phone2": "(095)732-08-07"
+   }
+  ]
+ },
+ {
+  "city": "Миколаїв",
+  "url": "autodriver.mk.ua",
+  "branches": [
+   {
+    "url": "autodriver.mk.ua/contacts/prospekt-tsentralnyiy-bud2",
+    "title": "проспект Центральний, буд.2",
+    "lat": "46.96901185556645",
+    "lng": "31.962868542464605",
+    "phone1": "(068)871-44-40",
+    "phone2": "(095)871-44-40"
+   },
+   {
+    "url": "autodriver.mk.ua/contacts/vul-kosmonavtiv-62",
+    "title": "вул. Космонавтів, 62",
+    "lat": "46.93845312406062",
+    "lng": "32.041547178725544",
+    "phone1": "(097) 962 79 97",
+    "phone2": "(050) 962 79 97"
+   },
+   {
+    "url": "autodriver.mk.ua/contacts/pr-tsentralnyiy-193",
+    "title": "пр. Центральний, 193",
+    "lat": "46.964440193545734",
+    "lng": "32.02121277630761",
+    "phone1": "(097)682-20-30",
+    "phone2": "(099)065-39-85"
+   },
+   {
+    "url": "autodriver.mk.ua/contacts/m-mykolayiv-bohoyavlenskyiy-prospekt-330",
+    "title": "м. Миколаїв, Богоявленський проспект, 330",
+    "lat": "46.861726398844624",
+    "lng": "32.01705631669479",
+    "phone1": "(096) 242-83-82",
+    "phone2": "(075) 242-83-84"
+   }
+  ]
+ },
+ {
+  "city": "Павлоград",
+  "url": "driving-courses.dp.ua",
+  "branches": [
+   {
+    "url": "driving-courses.dp.ua/contacts/vul-nova-5",
+    "title": "вул. Нова, 5",
+    "lat": "48.49456243790593",
+    "lng": "35.94178299787921",
+    "phone1": "(096) 038-37-73",
+    "phone2": "(050) 038-37-73"
+   },
+   {
+    "url": "driving-courses.dp.ua/contacts/pavlohradskyiy-ran-n-mternivka-vul-kurska-18",
+    "title": "Павлоградський ран-н, м.Тернівка, вул. Курська, 18",
+    "lat": "48.5237488681298",
+    "lng": "36.0712555109859",
+    "phone1": "(096) 115-64-46",
+    "phone2": "(099) 115-64-46"
+   },
+   {
+    "url": "driving-courses.dp.ua/contacts/vul-sobornaya-75",
+    "title": "вул. Соборная, 75",
+    "lat": "48.53272594880625",
+    "lng": "35.873640024044796",
+    "phone1": "(097) 899-47-74",
+    "phone2": "(095) 899-47-74"
+   }
+  ]
+ },
+ {
+  "city": "Вінниця",
+  "url": "autodriver.vn.ua",
+  "branches": [
+   {
+    "url": "autodriver.vn.ua/contacts/pr-kotsiubynskoho-70",
+    "title": "пр. Коцюбинського, 70",
+    "lat": "49.23802646604441",
+    "lng": "28.489683242527537",
+    "phone1": "(066) 111-95-02",
+    "phone2": "(068) 111-95-02"
+   },
+   {
+    "url": "autodriver.vn.ua/contacts/vul-keletska-53",
+    "title": "вул. Келецька, 53",
+    "lat": "49.224753712503656",
+    "lng": "28.422126374679685",
+    "phone1": "(068) 913-41-14",
+    "phone2": "(050) 913-41-14"
+   },
+   {
+    "url": "autodriver.vn.ua/contacts/vul-pyrohova-39",
+    "title": "вул. Пирогова, 39",
+    "lat": "49.22795988044765",
+    "lng": "28.45097304360857",
+    "phone1": "(096) 739-82-28",
+    "phone2": "(099) 739-82-28"
+   },
+   {
+    "url": "autodriver.vn.ua/contacts/vul-lebedynskoho-34",
+    "title": "вул. Лебединського, 34",
+    "lat": "49.230179234898756",
+    "lng": "28.512177941478434",
+    "phone1": "(068) 457-33-32",
+    "phone2": "(075) 457-33-32"
+   }
+  ]
+ },
+ {
+  "city": "Самар",
+  "url": "driving-school.dp.ua",
+  "branches": [
+   {
+    "url": "driving-school.dp.ua/contacts/vulytsya-hetmanska",
+    "title": "вул. Гетьманська, 34",
+    "lat": "48.637198952313554",
+    "lng": "35.259335631912094",
+    "phone1": "(068) 211-20-10",
+    "phone2": "(095) 211-20-10"
+   }
+  ]
+ },
+ {
+  "city": "Кам'янське",
+  "url": "driving.dp.ua",
+  "branches": [
+   {
+    "url": "driving.dp.ua/contacts/vul-budivelnykiv-39a",
+    "title": "вул. Будівельників, 39А",
+    "lat": "48.60356946040954",
+    "lng": "34.576635271135736",
+    "phone1": "(068) 622 01 10",
+    "phone2": "(050) 622 01 10"
+   },
+   {
+    "url": "driving.dp.ua/contacts/vulyczya-zvenygorodska",
+    "title": "проспект Свободи, 63",
+    "lat": "48.50954955717324",
+    "lng": "34.61176783982906",
+    "phone1": "(097) 838 74 47",
+    "phone2": "(095) 838 74 47"
+   }
+  ]
+ },
+ {
+  "city": "Світловодськ",
+  "url": "antaressv.kr.ua",
+  "branches": [
+   {
+    "url": "antaressv.kr.ua/contacts/vul-heroyiv-ukrayiny-37",
+    "title": "вул. Героїв України, 37",
+    "lat": "49.05536467899376",
+    "lng": "33.22788300137058",
+    "phone1": "(068) 338 15 70",
+    "phone2": "(095) 384 46 85"
+   }
+  ]
+ },
+ {
+  "city": "Покров",
+  "url": "drivingschool.dp.ua",
+  "branches": [
+   {
+    "url": "drivingschool.dp.ua/contacts/vulytsya-tsentralna-46",
+    "title": "вулиця Центральна, 46",
+    "lat": "47.654497246525494",
+    "lng": "34.1143122624514",
+    "phone1": "(068) 024-13-31",
+    "phone2": "(066) 024-13-31"
+   }
+  ]
+ },
+ {
+  "city": "Київ",
+  "url": "autodriver.kiev.ua",
+  "branches": [
+   {
+    "url": "autodriver.kiev.ua/contacts/pr-myru-bud-2-3",
+    "title": "пр. Миру, буд. 2/3",
+    "lat": "50.44322962556835",
+    "lng": "30.623864024215834",
+    "phone1": "(068) 736-43-34",
+    "phone2": "(050) 736-43-34"
+   },
+   {
+    "url": "autodriver.kiev.ua/contacts/pr-beresteiyskyiy--peremohy--136-",
+    "title": "пр. Берестейський (Перемоги), 136",
+    "lat": "50.45614928686372",
+    "lng": "30.36533257503122",
+    "phone1": "(068) 472-87-97",
+    "phone2": "(075) 472-87-97"
+   },
+   {
+    "url": "autodriver.kiev.ua/contacts/vul-hnata-iury-7d",
+    "title": "вул. Гната Юри, 7Д",
+    "lat": "50.43199133145632",
+    "lng": "30.38493632706512",
+    "phone1": "(096) 136-52-51",
+    "phone2": "(075) 136-52-51"
+   },
+   {
+    "url": "autodriver.kiev.ua/contacts/vul-ihorya-iuhnovskoho-4",
+    "title": "вул. Ігоря Юхновського, 4",
+    "lat": "50.483621646129286",
+    "lng": "30.595172339450453",
+    "phone1": "(068) 245-95-94",
+    "phone2": "(075) 245-95-94"
+   },
+   {
+    "url": "autodriver.kiev.ua/contacts/mvyshneve-vul-svyatoshynska-40a",
+    "title": "м.Вишневе, вул. Святошинська, 40а",
+    "lat": "50.39352368139633",
+    "lng": "30.369834275488795",
+    "phone1": "(096)193-56-46",
+    "phone2": "(075)193-56-46"
+   },
+   {
+    "url": "autodriver.kiev.ua/contacts/prosp-holosiyivskyiy-68",
+    "title": "просп. Голосіївський, 68",
+    "lat": "50.39933174454717",
+    "lng": "30.510943401384893",
+    "phone1": "(075)307-48-47",
+    "phone2": "(068)307-48-47"
+   },
+   {
+    "url": "autodriver.kiev.ua/contacts/vul-svitlytskoho-28",
+    "title": "вул. Світлицького, 28",
+    "lat": "50.512606385941645",
+    "lng": "30.43108966215479",
+    "phone1": "(068) 983-84-48",
+    "phone2": "(066) 983-84-48"
+   },
+   {
+    "url": "autodriver.kiev.ua/contacts/vul-bratstva-tarasivtsiv--9",
+    "title": "вул. Братства Тарасівців,  9",
+    "lat": "50.40345279721897",
+    "lng": "30.654034814319015",
+    "phone1": "(068) 309-43-53",
+    "phone2": "(075) 309-43-53"
+   },
+   {
+    "url": "autodriver.kiev.ua/contacts/vul-hetmana-polubotka-50a",
+    "title": "вул. Гетьмана Полуботка, 50а",
+    "lat": "50.46008707018676",
+    "lng": "30.632164588919508",
+    "phone1": "(098) 424-95-94",
+    "phone2": "(075) 424-95-94"
+   }
+  ]
+ },
+ {
+  "city": "Кременчук",
+  "url": "antares.pl.ua",
+  "branches": [
+   {
+    "url": "antares.pl.ua/contacts/vul-nebesnoyi-sotni-20b",
+    "title": "вул. Небесної Сотні, 20Б",
+    "lat": "49.06854819823874",
+    "lng": "33.412400671203585",
+    "phone1": "(068)559-81-18",
+    "phone2": "(066)559-81-18"
+   },
+   {
+    "url": "antares.pl.ua/contacts/vul-kyyivska-24",
+    "title": "вул. Київська, 24",
+    "lat": "49.093560519107776",
+    "lng": "33.42513023070109",
+    "phone1": "(097) 656 29 92",
+    "phone2": "(095) 656 29 92"
+   },
+   {
+    "url": "antares.pl.ua/contacts/vul-lesi-ukrayinky-37a",
+    "title": "вул. Лесі Українки, 37а",
+    "lat": "49.135495696059564",
+    "lng": "33.44168116152224",
+    "phone1": "(096) 345-29-39",
+    "phone2": "(075) 345-29-39"
+   }
+  ]
+ },
+ {
+  "city": "Умань",
+  "url": "uman.autodriver.ck.ua",
+  "branches": [
+   {
+    "url": "uman.autodriver.ck.ua/contacts/vul-kyzyla-andriya-4",
+    "title": "вул. Кизила Андрія, 4",
+    "lat": "48.749088566653704",
+    "lng": "30.218333944112278",
+    "phone1": "(050) 677-78-43",
+    "phone2": "(098) 677-78-43"
+   }
+  ]
+ },
+ {
+  "city": "Чернівці",
+  "url": "autodriver.cv.ua",
+  "branches": [
+   {
+    "url": "autodriver.cv.ua/contacts/vul-holovna-185-17a-1-poverh",
+    "title": "вул. Головна, 185/17А, 1 поверх",
+    "lat": "48.270720252143505",
+    "lng": "25.947692341512887",
+    "phone1": "(096) 772 63 36",
+    "phone2": "(095) 772 63 36"
+   }
+  ]
+ },
+ {
+  "city": "Конотоп",
+  "url": "konotop.autodriver.sm.ua",
+  "branches": [
+   {
+    "url": "konotop.autodriver.sm.ua/contacts/pr-myru-21",
+    "title": "пр. Миру, 21",
+    "lat": "51.23370779247982",
+    "lng": "33.20427635483168",
+    "phone1": "(068) 222-65-50",
+    "phone2": "(075) 927-77-23"
+   }
+  ]
+ },
+ {
+  "city": "Жмеринка",
+  "url": "zhmerinka.autodriver.vn.ua",
+  "branches": [
+   {
+    "url": "zhmerinka.autodriver.vn.ua/contacts/m-zhmerynka-vul-heroyiv-krut-1",
+    "title": "м. Жмеринка, вул. Героїв Крут, 1",
+    "lat": "49.0374970702636",
+    "lng": "28.1136274656788",
+    "phone1": "(097)626-38-83",
+    "phone2": "(099)626-38-83"
+   }
+  ]
+ },
+ {
+  "city": "Полтава",
+  "url": "autodriver.pl.ua",
+  "branches": [
+   {
+    "url": "autodriver.pl.ua/contacts/vul-velykotyrnivska-7",
+    "title": "вул. Великотирнівська, 7",
+    "lat": "49.566462579847865",
+    "lng": "34.49086358254704",
+    "phone1": "(097) 319-72-71",
+    "phone2": "(075) 319-72-71"
+   },
+   {
+    "url": "autodriver.pl.ua/contacts/vul-sobornosti-62",
+    "title": "вул. Соборності, 62",
+    "lat": "49.59643499488599",
+    "lng": "34.53803434473049",
+    "phone1": "(068) 304-45-46",
+    "phone2": "(075) 304-45-46"
+   },
+   {
+    "url": "autodriver.pl.ua/contacts/vul-nebesnoyi-sotni-91",
+    "title": "вул. Небесної Сотні, 91",
+    "lat": "49.576519756073615",
+    "lng": "34.58424111703429",
+    "phone1": "(075)134-27-37",
+    "phone2": "(097)134-27-37"
+   }
+  ]
+ },
+ {
+  "city": "Первомайськ",
+  "url": "pervomaisk.autodriver.mk.ua",
+  "branches": [
+   {
+    "url": "pervomaisk.autodriver.mk.ua/contacts/vul-hrushevskoho-41",
+    "title": "вул. Грушевського, 41",
+    "lat": "48.04192421968999",
+    "lng": "30.843953947069988",
+    "phone1": "(097)0588448",
+    "phone2": "(099)0588448"
+   }
+  ]
+ },
+ {
+  "city": "Житомир",
+  "url": "autodriver.zt.ua",
+  "branches": [
+   {
+    "url": "autodriver.zt.ua/contacts/vul-kyyivska-86",
+    "title": "вул. Київська, 86",
+    "lat": "50.26206029244822",
+    "lng": "28.678879003053094",
+    "phone1": "(068)197-48-38",
+    "phone2": "(075)197-48-38"
+   }
+  ]
+ },
+ {
+  "city": "Вознесенськ",
+  "url": "voznesensk.autodriver.mk.ua",
+  "branches": [
+   {
+    "url": "voznesensk.autodriver.mk.ua/contacts/vul-sobornosti-33",
+    "title": "вул. Соборності, 33",
+    "lat": "47.56427975988624",
+    "lng": "31.331317903752826",
+    "phone1": "(095) 435-46-64",
+    "phone2": "(096) 435-46-64"
+   }
+  ]
+ },
+ {
+  "city": "Нетішин",
+  "url": "netishyn.autodriver.km.ua",
+  "branches": [
+   {
+    "url": "netishyn.autodriver.km.ua/contacts/prospekt-nezalezhnosti-22a",
+    "title": "проспект Незалежності, 22А",
+    "lat": "50.33525614867158",
+    "lng": "26.648988784926072",
+    "phone1": "(096) 284-41-40",
+    "phone2": "(075) 284-41-40"
+   }
+  ]
+ },
+ {
+  "city": "Вільногірськ",
+  "url": "vilnogirsk.drivingschool.dp.ua",
+  "branches": [
+   {
+    "url": "vilnogirsk.drivingschool.dp.ua/contacts/vulytsya-tsentralna-65-1",
+    "title": "вулиця Центральна, 65/1",
+    "lat": "48.47708451871196",
+    "lng": "34.01172263089437",
+    "phone1": "(097)355-65-43",
+    "phone2": "(075)355-65-43"
+   }
+  ]
+ },
+ {
+  "city": "Чортків",
+  "url": "chortkiv.autodriver.te.ua",
+  "branches": [
+   {
+    "url": "chortkiv.autodriver.te.ua/contacts/vul-tarasa-shevchenka-54-prym-17",
+    "title": "вул. Тараса Шевченка, 54, прим. 17",
+    "lat": "49.0178873890054",
+    "lng": "25.797136615087485",
+    "phone1": "(068) 359-87-67",
+    "phone2": "(075) 359-87-67"
+   }
+  ]
+ },
+ {
+  "city": "Ромни",
+  "url": "romny.autodriver.sm.ua",
+  "branches": [
+   {
+    "url": "romny.autodriver.sm.ua/contacts/-vul-soborna-21",
+    "title": "вул. Соборна, 21",
+    "lat": "50.74685066951455",
+    "lng": "33.486153784210146",
+    "phone1": "(068) 268-79-89",
+    "phone2": "(075) 268-79-89"
+   }
+  ]
+ },
+ {
+  "city": "Південноукраїнськ",
+  "url": "pivden.autodriver.mk.ua",
+  "branches": [
+   {
+    "url": "pivden.autodriver.mk.ua/contacts/pr-nezalezhnosti-bud-26-a-3",
+    "title": "пр. Незалежності, буд 26/а-3",
+    "lat": "47.8285001023528",
+    "lng": "31.166031910495086",
+    "phone1": "(068) 141-72-71",
+    "phone2": "(075) 141-72-71"
+   }
+  ]
+ },
+ {
+  "city": "Інгулець",
+  "url": "ingulec.antares.kr.ua",
+  "branches": [
+   {
+    "url": "ingulec.antares.kr.ua/contacts/prospekt-peremohy-37-v",
+    "title": "проспект Перемоги, 37 В",
+    "lat": "47.68342998865902",
+    "lng": "33.15971366541833",
+    "phone1": "(068) 456-27-28",
+    "phone2": "(075) 456-27-28"
+   }
+  ]
+ },
+ {
+  "city": "Жовті Води",
+  "url": "zhovtivody.autocourses.dp.ua",
+  "branches": [
+   {
+    "url": "zhovtivody.autocourses.dp.ua/contacts/vul-heroyiv-chornobylya--47a",
+    "title": "вул. Героїв Чорнобиля , 47а",
+    "lat": "48.340061525119864",
+    "lng": "33.48593046265219",
+    "phone1": "(097)168-83-93",
+    "phone2": "(066)168-83-93"
+   }
+  ]
+ },
+ {
+  "city": "Гайсин",
+  "url": "gaysin.autodriver.vn.ua",
+  "branches": [
+   {
+    "url": "gaysin.autodriver.vn.ua/contacts/vul-tsentralna-46",
+    "title": "вул. Центральна, 46",
+    "lat": "48.81029685786037",
+    "lng": "29.38993621632159",
+    "phone1": "",
+    "phone2": ""
+   }
+  ]
+ },
+ {
+  "city": "Охтирка",
+  "url": "okhtyrka.autodriver.sm.ua",
+  "branches": [
+   {
+    "url": "okhtyrka.autodriver.sm.ua/contacts/vul-batiuka-49a",
+    "title": "вул. Батюка, 49А",
+    "lat": "50.30181222402531",
+    "lng": "34.896469617757916",
+    "phone1": "",
+    "phone2": ""
+   }
+  ]
+ },
+ {
+  "city": "Синельникове",
+  "url": "synelnykove.autocourses.dp.ua",
+  "branches": [
+   {
+    "url": "synelnykove.autocourses.dp.ua/contacts/vul-pivdenna-bud-8",
+    "title": "вул. Південна, буд. 8",
+    "lat": "48.31743021675942",
+    "lng": "35.52556703833151",
+    "phone1": "(068) 454-43-42",
+    "phone2": "(075) 454-43-42"
+   }
+  ]
+ },
+ {
+  "city": "Корсунь-Шевченківський",
+  "url": "korsun.autodriver.ck.ua",
+  "branches": [
+   {
+    "url": "korsun.autodriver.ck.ua/contacts/vul-shevchenka-35",
+    "title": "вул. Шевченка, 35",
+    "lat": "49.41760006804851",
+    "lng": "31.252627401936373",
+    "phone1": "(098) 743-19-29",
+    "phone2": "(095) 743-19-29"
+   }
+  ]
+ },
+ {
+  "city": "Харків",
+  "url": "autodriver.kh.ua",
+  "branches": [
+   {
+    "url": "autodriver.kh.ua/contacts/pr-nauky-24",
+    "title": "пр. Науки, 24",
+    "lat": "50.0191514503802",
+    "lng": "36.225738097135846",
+    "phone1": "(075)316-69-59",
+    "phone2": "(097)316-69-59"
+   },
+   {
+    "url": "autodriver.kh.ua/contacts/pr-iuvileiynyiy-56-kimn-607",
+    "title": "пр. Ювілейний, 56, кімн. 607",
+    "lat": "49.996690404823795",
+    "lng": "36.336863781804055",
+    "phone1": "(066)592-84-83",
+    "phone2": "(096)592-84-83"
+   },
+   {
+    "url": "autodriver.kh.ua/contacts/pr-hryhoriya-skovorody-43",
+    "title": "пр. Григорія Сковороди, 43",
+    "lat": "49.999139121037324",
+    "lng": "36.24141647601139",
+    "phone1": "(096)932-99-98",
+    "phone2": "(066)932-99-98"
+   }
+  ]
+ },
+ {
+  "city": "Чернігів",
+  "url": "autodriver.cn.ua",
+  "branches": [
+   {
+    "url": "autodriver.cn.ua/contacts/pr-levka-luk-yanenka-14",
+    "title": "пр. Левка Лук’яненка, 14",
+    "lat": "51.51074771806082",
+    "lng": "31.328804658840152",
+    "phone1": "(095)057-42-32",
+    "phone2": "(096)057-42-32"
+   },
+   {
+    "url": "autodriver.cn.ua/contacts/pr-peremohy-89",
+    "title": "пр. Перемоги, 89",
+    "lat": "51.49445451845432",
+    "lng": "31.296177334840703",
+    "phone1": "(098) 239-66-65",
+    "phone2": "(075) 239-66-65"
+   }
+  ]
+ },
+ {
+  "city": "Луцьк",
+  "url": "autodriver.lt.ua",
+  "branches": [
+   {
+    "url": "autodriver.lt.ua/contacts/prosp-peremohy-20",
+    "title": "просп. Перемоги, 20",
+    "lat": "50.7544835467581",
+    "lng": "25.347371926245128",
+    "phone1": "(097)427-58-57",
+    "phone2": "(095)427-58-57"
+   }
+  ]
+ },
+ {
+  "city": "Шепетівка",
+  "url": "shepetivka.autodriver.km.ua",
+  "branches": [
+   {
+    "url": "shepetivka.autodriver.km.ua/contacts/prospekt-myru-32",
+    "title": "Проспект Миру, 32",
+    "lat": "50.18137460620461",
+    "lng": "27.06105195626467",
+    "phone1": "(068)339-35-34",
+    "phone2": "(066)339-35-34"
+   }
+  ]
+ },
+ {
+  "city": "Славута",
+  "url": "slavuta.autodriver.km.ua",
+  "branches": [
+   {
+    "url": "slavuta.autodriver.km.ua/contacts/vul-tserkovna-45",
+    "title": "вул. Церковна, 45",
+    "lat": "50.29810579841259",
+    "lng": "26.86442354228466",
+    "phone1": "",
+    "phone2": ""
+   }
+  ]
+ },
+ {
+  "city": "Ладижин",
+  "url": "ladyzhyn.autodriver.vn.ua",
+  "branches": [
+   {
+    "url": "ladyzhyn.autodriver.vn.ua/contacts/vul-budivelnykiv-38h",
+    "title": "вул. Будівельників, 38Г",
+    "lat": "48.68232729599567",
+    "lng": "29.230274405280657",
+    "phone1": "(075) 392-27-26",
+    "phone2": "(097) 392-27-26"
+   }
+  ]
+ },
+ {
+  "city": "Ужгород",
+  "url": "autodriver.uz.ua",
+  "branches": [
+   {
+    "url": "autodriver.uz.ua/contacts/ploshcha-kyryla-i-mefodiya-4",
+    "title": "площа Кирила і Мефодія, 4",
+    "lat": "48.612782282804986",
+    "lng": "22.29184792057033",
+    "phone1": "(098) 423-71-72",
+    "phone2": "(075) 423-71-72"
+   }
+  ]
+ },
+ {
+  "city": "Львів",
+  "url": "autodriver.lviv.ua",
+  "branches": [
+   {
+    "url": "autodriver.lviv.ua/contacts/prosp-chervonoyi-kalyny-77-kv143",
+    "title": "просп. Червоної Калини, 77, кв.143",
+    "lat": "49.79589534024255",
+    "lng": "24.05584199760172",
+    "phone1": "(097) 416-48-47",
+    "phone2": "(075) 416-48-47"
+   }
+  ]
+ },
+ {
+  "city": "Шостка",
+  "url": "shostka.autodriver.sm.ua",
+  "branches": [
+   {
+    "url": "shostka.autodriver.sm.ua/contacts/vul-myru-10a",
+    "title": "вул. Миру, 10а",
+    "lat": "51.86449769386868",
+    "lng": "33.477834072768296",
+    "phone1": "(096) 178-41-51",
+    "phone2": "(075) 178-41-51"
+   }
+  ]
+ },
+ {
+  "city": "Козятин",
+  "url": "kozyatin.autodriver.vn.ua",
+  "branches": [
+   {
+    "url": "kozyatin.autodriver.vn.ua/contacts/vul-heroyiv-maiydanu-14",
+    "title": "вул. Героїв Майдану, 14",
+    "lat": "49.71472957229252",
+    "lng": "28.835970814912653",
+    "phone1": "(068)486-06-60",
+    "phone2": "(066)486-06-60"
+   }
+  ]
+ },
+ {
+  "city": "Лозова",
+  "url": "lozova.autodriver.kh.ua",
+  "branches": [
+   {
+    "url": "lozova.autodriver.kh.ua/contacts/vul-soborna-10",
+    "title": "вул. Соборна, 10",
+    "lat": "48.88944215725893",
+    "lng": "36.31358961574237",
+    "phone1": "",
+    "phone2": ""
+   }
+  ]
+ },
+ {
+  "city": "Горішні Плавні",
+  "url": "horishni-plavni.autodriver.pl.ua",
+  "branches": [
+   {
+    "url": "horishni-plavni.autodriver.pl.ua/contacts/vul-heroyiv-dnipra-37",
+    "title": "вул. Героїв Дніпра, 37",
+    "lat": "49.004872759523465",
+    "lng": "33.63771174121731",
+    "phone1": "",
+    "phone2": ""
+   }
+  ]
+ },
+ {
+  "city": "Івано-Франківськ",
+  "url": "autoschool.if.ua",
+  "branches": [
+   {
+    "url": "autoschool.if.ua/contacts/vul-nezalezhnosti-67",
+    "title": "вул. Незалежності, 67",
+    "lat": "48.918964166448426",
+    "lng": "24.717113913297702",
+    "phone1": "(098)427-19-20",
+    "phone2": "(095)427-19-20"
+   }
+  ]
+ },
+ {
+  "city": "Лубни",
+  "url": "lubny.autodriver.pl.ua",
+  "branches": [
+   {
+    "url": "lubny.autodriver.pl.ua/contacts/vul-yaroslava-mudroho-46",
+    "title": "вул. Ярослава Мудрого, 46",
+    "lat": "50.01411804054981",
+    "lng": "33.00030049439299",
+    "phone1": "(097) 457-41-31",
+    "phone2": "(075) 457-41-31"
+   }
+  ]
+ },
+ {
+  "city": "Кам'янець-Подільський",
+  "url": "kp.autodriver.km.ua",
+  "branches": [
+   {
+    "url": "kp.autodriver.km.ua/contacts/vulytsya-soborna-29b",
+    "title": "вулиця Соборна, 29б",
+    "lat": "48.6796848845749",
+    "lng": "26.59051125619736",
+    "phone1": "(097)948-70-80",
+    "phone2": "(095)948-70-80"
+   }
+  ]
+ },
+ {
+  "city": "Миргород",
+  "url": "myrgorod.autodriver.pl.ua",
+  "branches": [
+   {
+    "url": "myrgorod.autodriver.pl.ua/contacts/vul-hoholya-116",
+    "title": "вул. Гоголя, 116",
+    "lat": "49.967942976016126",
+    "lng": "33.60867631514879",
+    "phone1": "(068)614-85-75",
+    "phone2": "(066)614-85-75"
+   }
+  ]
+ },
+ {
+  "city": "Апостолове",
+  "url": "apostolove.drivingschool.dp.ua",
+  "branches": [
+   {
+    "url": "apostolove.drivingschool.dp.ua/contacts/vulytsya-tsentralna-49",
+    "title": "вулиця Центральна, 49",
+    "lat": "47.66054314473165",
+    "lng": "33.71304483528832",
+    "phone1": "(096) 423-48-58",
+    "phone2": "(075) 423-48-58"
+   }
+  ]
+ },
+ {
+  "city": "Гадяч",
+  "url": "hadyach.autodriver.pl.ua",
+  "branches": [
+   {
+    "url": "hadyach.autodriver.pl.ua/contacts/vul-poltavska-23",
+    "title": "вул. Полтавська, 23",
+    "lat": "50.37104720371319",
+    "lng": "33.98383999703768",
+    "phone1": "(068) 614-85-75",
+    "phone2": "(066) 614-85-75"
+   }
+  ]
+ }
+]

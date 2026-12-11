@@ -1,0 +1,69 @@
+<!--meta {
+  "key": "kvit",
+  "path": "/kvit/",
+  "title": "Тести ПДР 2026 онлайн | Підготовка до іспиту — Автошкола «Антарес»",
+  "description": "Безкоштовні онлайн-тести ПДР України 2026 року. Готуйтеся до теоретичного іспиту в Сервісному центрі МВС разом з автошколою «Антарес». Перевірте свої знання прямо зараз!"
+} -->
+
+<section class="hero page-hero" aria-labelledby="pdr-title">
+  <div class="container">
+    <div class="split split--60" style="align-items:end">
+      <div class="hero__content">
+        <nav aria-label="Хлібні крихти"><ol class="breadcrumbs reveal"><li><a href="{{root}}">Головна</a></li><li aria-current="page">Білети ПДР онлайн</li></ol></nav>
+        <h1 class="reveal" id="pdr-title" style="--d:.05s">Білети ПДР <span class="mark">2026</span> онлайн</h1>
+        <p class="lead hero__lead reveal" style="--d:.1s">Безкоштовні тести ПДР України. Готуйтеся до теоретичного іспиту в Сервісному центрі МВС разом з автошколою «Антарес» — перевірте свої знання прямо зараз.</p>
+        <div class="hero__actions reveal" style="--d:.15s">
+          <a class="btn btn--primary btn--lg" href="#test">Почати тест {{i:arrow}}</a>
+          <a class="btn btn--ghost btn--lg" href="#zapys">Записатися на навчання</a>
+        </div>
+      </div>
+      <ul class="features reveal" style="grid-template-columns:1fr;gap:1.25rem;--d:.15s">
+        <li class="feature"><span class="feature__icon">{{i:test}}</span><div><h3 style="color:#fff">Актуальні білети 2026</h3><p style="color:var(--text-on-dark-muted)">Онлайн-тести ПДР України 2026 року.</p></div></li>
+        <li class="feature"><span class="feature__icon">{{i:check}}</span><div><h3 style="color:#fff">Безкоштовно</h3><p style="color:var(--text-on-dark-muted)">Тренуйтеся скільки потрібно — тести безкоштовні.</p></div></li>
+        <li class="feature"><span class="feature__icon">{{i:award}}</span><div><h3 style="color:#fff">Підготовка до іспиту в СЦ МВС</h3><p style="color:var(--text-on-dark-muted)">Перевірте знання перед теоретичним іспитом у Сервісному центрі МВС.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="test" style="padding-top:clamp(2rem,1.5rem + 2vw,3.5rem)" aria-label="Онлайн-тест ПДР">
+  <div class="container">
+    <div class="pdr-frame reveal">
+      <div class="pdr-frame__bar">
+        <span style="display:flex;gap:.9rem;align-items:center"><i aria-hidden="true"><b></b></i> Тести ПДР 2026</span>
+        <a href="https://test2.avtoshkolaantares.ua" target="_blank" rel="noopener">Відкрити на весь екран {{i:external}}</a>
+      </div>
+      <div class="pdr-frame__body">
+        <iframe id="testing-content" title="Онлайн-тести ПДР 2026" loading="lazy" data-src="https://test2.avtoshkolaantares.ua" allow="fullscreen"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="pdr-next">
+  <div class="container split">
+    <div style="display:grid;gap:1.25rem">
+      <p class="eyebrow reveal">Наступний крок</p>
+      <h2 class="h2 reveal" id="pdr-next">Теорію знаєте? Час до практики</h2>
+      <p class="lead reveal">Запишіться на навчання в автошколі «Антарес» у своєму місті або оберіть зручний онлайн-формат.</p>
+      <div class="hero__actions reveal">
+        <a class="btn btn--primary btn--lg" href="#zapys">Записатися {{i:arrow}}</a>
+        <a class="btn btn--outline btn--lg" href="{{root}}avtoshkoly/">Знайти філію</a>
+      </div>
+    </div>
+    <div class="bento reveal" style="grid-template-columns:1fr 1fr">
+      <a class="tile tile--dark" href="{{root}}avtoshkoly/" style="grid-column:auto;min-height:220px">
+        <span class="tile__icon">{{i:wheel}}</span>
+        <h3>Автошколи у {{cityCount}} містах</h3>
+        <div class="tile__foot"><span class="tile__meta">{{branchCount}} {{branchesWord}}</span><span class="tile__go">{{i:arrow}}</span></div>
+      </a>
+      <a class="tile tile--yellow" href="https://avtoshkolaantares.online/" rel="noopener" style="grid-column:auto;min-height:220px">
+        <span class="tile__icon">{{i:laptop}}</span>
+        <h3>Навчання онлайн</h3>
+        <div class="tile__foot"><span class="tile__meta">З будь-якого міста</span><span class="tile__go">{{i:arrow-ur}}</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- @lead -->

@@ -1,0 +1,271 @@
+<!--meta {
+  "key": "home",
+  "path": "/",
+  "title": "Мережа автошкіл «Антарес» в Україні | Офіційний сайт",
+  "description": "Всеукраїнська мережа автошкіл «Антарес» — професійне навчання водінню всіх категорій у 57 містах. Оберіть своє місто, дізнайтесь умови та запишіться на курси онлайн."
+} -->
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container">
+    <div class="hero__grid">
+      <div class="hero__content">
+        <div class="hero__badges reveal">
+          <span class="chip chip--yellow"><span class="dot-live" aria-hidden="true"></span>Всеукраїнська мережа автошкіл</span>
+        </div>
+        <h1 class="reveal" id="hero-title" style="--d:.05s">Навчання водінню у&nbsp;<span class="mark">{{cityCount}}&nbsp;містах</span> України</h1>
+        <p class="lead hero__lead reveal" style="--d:.1s">Автошкола «Антарес» — професійне навчання водінню всіх категорій. Оберіть своє місто, дізнайтесь умови та запишіться на курси онлайн.</p>
+
+        <div class="finder reveal" style="--d:.15s" data-finder>
+          <label class="finder__label" for="finder-input">Знайдіть автошколу у своєму місті</label>
+          <div class="finder__field">
+          <div class="finder__box">
+            {{i:search}}
+            <input class="finder__input" id="finder-input" type="text" inputmode="search" autocomplete="off" spellcheck="false"
+              placeholder="Введіть ваше місто" role="combobox" aria-expanded="false" aria-controls="finder-list" aria-autocomplete="list">
+            <button class="btn btn--primary" type="button" data-finder-go>Знайти {{i:arrow}}</button>
+          </div>
+          <div class="finder__list" id="finder-list" role="listbox" aria-label="Міста"></div>
+          </div>
+          <div class="finder__quick">
+            <span>Популярні:</span>
+            <a href="https://autodriver.kiev.ua">Київ</a>
+            <a href="https://autocourses.dp.ua">Дніпро</a>
+            <a href="https://avtoshkola.zp.ua">Запоріжжя</a>
+            <a href="https://antares.kr.ua">Кривий Ріг</a>
+            <a href="https://autodriver.od.ua">Одеса</a>
+          </div>
+        </div>
+
+        <div class="hero__actions reveal" style="--d:.2s">
+          <a class="btn btn--ghost" href="#zapys" data-cta="hero">Не знайшли своє місто? Залиште заявку {{i:arrow}}</a>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal" style="--d:.15s">
+        <!-- @constellation -->
+        <p class="constellation__caption"><img src="{{root}}assets/img/star.svg" alt="" width="22" height="22">Кожна зірка — автошкола «Антарес». Наведіть, щоб побачити кількість філій.</p>
+      </div>
+    </div>
+
+    <dl class="stats reveal">
+      <div class="stat"><dt class="stat__label">міст в Україні</dt><dd class="stat__value" style="order:-1">{{cityCount}}</dd></div>
+      <div class="stat"><dt class="stat__label">філій мережі</dt><dd class="stat__value" style="order:-1">{{branchCount}}</dd></div>
+      <div class="stat"><dt class="stat__label">навчання водінню</dt><dd class="stat__value" style="order:-1">Усі <small>категорії</small></dd></div>
+      <div class="stat"><dt class="stat__label">від monobank</dt><dd class="stat__value" style="order:-1">Частинами</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ STEPS ============ -->
+<section class="section section--white" aria-labelledby="steps-title">
+  <div class="container">
+    <div class="section-head section-head--row">
+      <div style="display:grid;gap:1rem">
+        <p class="eyebrow reveal">Як почати</p>
+        <h2 class="h2 reveal" id="steps-title">Три кроки до навчання в «Антарес»</h2>
+      </div>
+      <a class="btn btn--dark reveal" href="#zapys" data-cta="steps">Записатися зараз {{i:arrow}}</a>
+    </div>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step__num" aria-hidden="true">1</span>
+        <h3>Оберіть місто</h3>
+        <p>Знайдіть автошколу «Антарес» у своєму місті та найближчу філію — <a href="{{root}}avtoshkoly/">усі адреси й телефони</a> зібрані в одному місці.</p>
+      </li>
+      <li class="step reveal" style="--d:.1s">
+        <span class="step__num" aria-hidden="true">2</span>
+        <h3>Залиште заявку</h3>
+        <p>Онлайн-формою на сайті, у Telegram-боті або за телефоном <a href="tel:+380686807070">(068)&nbsp;680-70-70</a>.</p>
+      </li>
+      <li class="step reveal" style="--d:.2s">
+        <span class="step__num" aria-hidden="true">3</span>
+        <h3>Дізнайтеся умови</h3>
+        <p>Отримайте умови навчання та розклад занять у вашій філії — і починайте шлях до посвідчення водія.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ SERVICES (bento) ============ -->
+<section class="section" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Для майбутніх водіїв</p>
+      <h2 class="h2 reveal" id="services-title">Усе, що потрібно, щоб сісти за кермо</h2>
+      <p class="lead reveal">Навчання в автошколі у вашому місті, онлайн-формат, підготовка до теоретичного іспиту та подарунок для близьких.</p>
+    </div>
+
+    <div class="bento">
+      <a class="tile tile--dark tile--span-7 tile--tall reveal" href="{{root}}avtoshkoly/">
+        <span class="tile__icon">{{i:wheel}}</span>
+        <h3>Навчання в автошколі у вашому місті</h3>
+        <p>{{branchCount}} {{branchesWord}} у {{cityCount}} містах України. Знайдіть найближчу адресу, телефон і розклад занять.</p>
+        <!-- @topCities -->
+        <div class="tile__foot"><span class="tile__meta">Адреси та телефони</span><span class="tile__go">{{i:arrow}}</span></div>
+      </a>
+
+      <a class="tile tile--yellow tile--span-5 tile--tall reveal" href="{{root}}kvit/" style="--d:.08s">
+        <span class="tile__icon">{{i:test}}</span>
+        <h3>Білети ПДР онлайн</h3>
+        <p>Безкоштовні тести ПДР 2026 року для підготовки до теоретичного іспиту в Сервісному центрі МВС.</p>
+        <div class="quiz-art" aria-hidden="true">
+          <div><i></i>Варіант відповіді А</div>
+          <div class="is-ok"><i></i>Варіант відповіді Б</div>
+        </div>
+        <div class="tile__foot"><span class="tile__meta">Пройти тест</span><span class="tile__go">{{i:arrow}}</span></div>
+      </a>
+
+      <a class="tile tile--span-4 reveal" href="https://avtoshkolaantares.online/" rel="noopener">
+        <span class="tile__icon">{{i:laptop}}</span>
+        <h3>Навчання онлайн</h3>
+        <p>Навчання в онлайн-форматі — з будь-якого міста України.</p>
+        <div class="tile__foot"><span class="tile__meta">avtoshkolaantares.online</span><span class="tile__go">{{i:arrow-ur}}</span></div>
+      </a>
+
+      <a class="tile tile--span-4 reveal" href="{{root}}sertificate/" style="--d:.08s">
+        <span class="tile__icon">{{i:gift}}</span>
+        <h3>Подарунковий сертифікат</h3>
+        <p>Сертифікат на навчання водінню — від 4&nbsp;000 до 15&nbsp;000&nbsp;₴. Діє у філіях по всій Україні.</p>
+        <div class="tile__foot"><span class="tile__meta">4 номінали</span><span class="tile__go">{{i:arrow}}</span></div>
+      </a>
+
+      <div class="tile tile--span-4 reveal" style="--d:.16s">
+        <span class="tile__icon" style="background:#141417;color:#fff">{{i:paw}}</span>
+        <h3>Оплата частинами</h3>
+        <p>Тут доступна «Покупка частинами» від monobank — навчання без великого одноразового платежу.</p>
+        <div class="tile__foot"><a class="link-arrow" href="#zapys">Дізнатися умови {{i:arrow}}</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CITIES ============ -->
+<section class="section section--dark section--pattern" id="all-cities" aria-labelledby="cities-title">
+  <div class="container">
+    <div class="section-head section-head--row">
+      <div style="display:grid;gap:1rem">
+        <p class="eyebrow reveal">Автошколи мережі</p>
+        <h2 class="h2 reveal" id="cities-title">Оберіть своє місто</h2>
+      </div>
+      <a class="btn btn--ghost reveal" href="{{root}}avtoshkoly/">Усі адреси та телефони {{i:arrow}}</a>
+    </div>
+    <div class="cities-tools reveal">
+      <label class="search-field">
+        <span class="sr-only">Пошук міста</span>
+        {{i:search}}
+        <input type="search" placeholder="Пошук міста…" data-city-filter autocomplete="off">
+      </label>
+      <p class="cities-count" data-city-count aria-live="polite"><b>{{cityCount}}</b> міст · <b>{{branchCount}}</b> філій</p>
+    </div>
+    <div class="reveal">
+      <!-- @cityGrid -->
+      <p class="city-empty" data-city-empty hidden>Такого міста поки немає в мережі. Спробуйте <a href="https://avtoshkolaantares.online/">навчання онлайн</a> або <a href="#zapys">залиште заявку</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MONOBANK + CERTIFICATES ============ -->
+<section class="section section--yellow" aria-labelledby="gift-title">
+  <div class="container split">
+    <div style="display:grid;gap:1.25rem">
+      <p class="eyebrow reveal">Подарунковий сертифікат</p>
+      <h2 class="h2 reveal" id="gift-title">Найкращий подарунок для майбутнього водія</h2>
+      <p class="lead reveal">Сертифікат на навчання в автошколі «Антарес» — корисний подарунок, який діє у філіях мережі по всій Україні.</p>
+      <div class="price-pills reveal" role="group" aria-label="Номінали сертифікатів">
+        <span>4 000 ₴</span><span>5 000 ₴</span><span>10 000 ₴</span><span>15 000 ₴</span>
+      </div>
+      <div class="reveal"><a class="btn btn--dark btn--lg" href="{{root}}sertificate/">Обрати сертифікат {{i:arrow}}</a></div>
+    </div>
+    <div class="gift-stack reveal" aria-hidden="true" style="--d:.1s">
+      <div class="gift"><img class="gift__star" src="{{root}}assets/img/star.svg" alt=""><div class="gift__top"><span class="gift__label">Сертифікат</span></div><div class="gift__value">4 000<small>₴</small></div></div>
+      <div class="gift"><img class="gift__star" src="{{root}}assets/img/star.svg" alt=""><div class="gift__top"><img src="{{root}}assets/img/logo-dark.svg" alt=""></div><div class="gift__value">10 000<small>₴</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight section--white" aria-label="Оплата частинами">
+  <div class="container">
+    <div class="mono reveal">
+      <span class="mono__paw">{{i:paw}}</span>
+      <div>
+        <h3>Тут доступна <em>Покупка частинами</em> від monobank</h3>
+        <p>Оплачуйте навчання в автошколі частинами — уточніть деталі під час запису.</p>
+      </div>
+      <a class="btn btn--primary" href="#zapys" data-cta="mono">Записатися {{i:arrow}}</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRO / PARTNERS ============ -->
+<section class="section section--white" style="padding-top:0" aria-labelledby="pro-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Робота та партнерство</p>
+      <h2 class="h2 reveal" id="pro-title">Розвивайтеся разом з «Антарес»</h2>
+    </div>
+    <div class="pro-grid">
+      <a class="pro pro--feature reveal" href="{{root}}instructors/">
+        <span class="pro__kicker">Школа інструкторів · Набір 2026</span>
+        <h3>Станьте інструктором з водіння — навчання за наш рахунок</h3>
+        <p class="pro__big"><small>Премія після атестації</small>20 000 ₴</p>
+        <p>Без обовʼязкового працевлаштування. Медогляд, документи, іспити й дорогу на іспит оплачує «Антарес».</p>
+        <span class="link-arrow">Подати заявку {{i:arrow}}</span>
+      </a>
+      <a class="pro reveal" href="https://franchize.avtoshkolaantares.ua" rel="noopener" style="--d:.08s">
+        <span class="pro__kicker">Для бізнесу</span>
+        <h3>Франшиза автошколи «Антарес»</h3>
+        <p>Відкрийте автошколу під брендом всеукраїнської мережі.</p>
+        <span class="link-arrow">Детальніше {{i:arrow-ur}}</span>
+      </a>
+      <a class="pro reveal" href="https://public.avtoshkolaantares.ua" rel="noopener" style="--d:.16s">
+        <span class="pro__kicker">Документи</span>
+        <h3>Публічна інформація</h3>
+        <p>Публічна інформація про автошколи мережі «Антарес».</p>
+        <span class="link-arrow">Переглянути {{i:arrow-ur}}</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" aria-labelledby="faq-title">
+  <div class="container faq">
+    <div class="faq__aside">
+      <p class="eyebrow reveal">Питання та відповіді</p>
+      <h2 class="h2 reveal" id="faq-title">Коротко про головне</h2>
+      <p class="lead reveal">Не знайшли відповідь? Зателефонуйте — підкажемо.</p>
+      <div class="reveal"><a class="btn btn--dark" href="tel:+380686807070">{{i:phone}} (068) 680-70-70</a></div>
+    </div>
+    <div class="faq__list">
+      <details class="qa reveal">
+        <summary>Як записатися до автошколи «Антарес»?{{toggle}}</summary>
+        <div class="qa__body"><p>Залиште <a href="#zapys">онлайн-заявку</a> на цьому сайті, напишіть у <a href="https://t.me/AvtoshkolaAntares_bot?start=66b1ef5043e2e6c703072077" target="_blank" rel="noopener">Telegram-бот</a> або зателефонуйте на телефон мережі (068)&nbsp;680-70-70. Також можна звернутися напряму до філії у своєму місті — <a href="{{root}}avtoshkoly/">ось усі адреси й телефони</a>.</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary>У яких містах працює «Антарес»?{{toggle}}</summary>
+        <div class="qa__body"><p>Мережа налічує {{branchCount}} {{branchesWord}} у {{cityCount}} містах України — від Ужгорода до Харкова. Повний перелік — у <a href="#all-cities">списку міст</a>.</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary>Де дізнатися вартість і розклад навчання?{{toggle}}</summary>
+        <div class="qa__body"><p>Умови та розклад занять визначає автошкола у вашому місті. Оберіть своє місто або філію на сторінці <a href="{{root}}avtoshkoly/">«Автошколи»</a> — там є посилання на розклад занять кожної філії.</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary>Чи можна оплатити навчання частинами?{{toggle}}</summary>
+        <div class="qa__body"><p>Так, у автошколі доступна «Покупка частинами» від monobank.</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary>Чи можна навчатися онлайн?{{toggle}}</summary>
+        <div class="qa__body"><p>Так, є <a href="https://avtoshkolaantares.online/" rel="noopener">навчання онлайн</a>. А для самостійної підготовки до теоретичного іспиту — безкоштовні <a href="{{root}}kvit/">білети ПДР онлайн</a>.</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary>Чи можна подарувати навчання?{{toggle}}</summary>
+        <div class="qa__body"><p>Так, оберіть <a href="{{root}}sertificate/">подарунковий сертифікат</a> номіналом 4&nbsp;000, 5&nbsp;000, 10&nbsp;000 або 15&nbsp;000&nbsp;₴. Сертифікат діє у філіях мережі по всій Україні.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- @lead -->
+
+<!-- @citiesJson -->

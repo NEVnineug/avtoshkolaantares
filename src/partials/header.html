@@ -1,0 +1,51 @@
+<a class="skip-link" href="#main">Перейти до змісту</a>
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a class="header__logo" href="{{root}}" aria-label="Автошкола «Антарес» — на головну">
+      <img src="{{root}}assets/img/logo-dark.svg" width="168" height="42" alt="Автошкола «Антарес»">
+    </a>
+    <nav class="nav" aria-label="Головне меню">
+      <ul class="nav__list">
+        <li><a class="nav__link" data-key="schools" href="{{root}}avtoshkoly/">Автошколи</a></li>
+        <li><a class="nav__link" href="https://avtoshkolaantares.online/" rel="noopener">Навчання онлайн</a></li>
+        <li><a class="nav__link" data-key="kvit" href="{{root}}kvit/">Білети ПДР</a></li>
+        <li><a class="nav__link" data-key="sertificate" href="{{root}}sertificate/">Сертифікати</a></li>
+        <li><a class="nav__link" data-key="instructors" href="{{root}}instructors/">Інструкторам</a></li>
+        <li><a class="nav__link" href="https://franchize.avtoshkolaantares.ua" rel="noopener">Франшиза</a></li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <a class="header__phone" href="tel:+380686807070"><b>(068) 680-70-70</b><span>Телефон мережі</span></a>
+      <a class="header__call" href="tel:+380686807070" aria-label="Зателефонувати: (068) 680-70-70">{{i:phone}}</a>
+      <a class="btn btn--primary btn--sm" href="{{ctaHref}}" data-cta="header">{{ctaLabel}}</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Відкрити меню"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" aria-label="Мобільне меню" hidden>
+  <div class="container mobile-menu__inner">
+    <div>
+      <p class="mobile-menu__label">Учням</p>
+      <ul class="mobile-menu__list">
+        <li><a href="{{root}}avtoshkoly/">Автошколи та адреси {{i:arrow}}</a></li>
+        <li><a href="https://avtoshkolaantares.online/" rel="noopener">Навчання онлайн {{i:arrow-ur}}</a></li>
+        <li><a href="{{root}}kvit/">Білети ПДР онлайн {{i:arrow}}</a></li>
+        <li><a href="{{root}}sertificate/">Подарункові сертифікати {{i:arrow}}</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mobile-menu__label">Партнерам</p>
+      <ul class="mobile-menu__list">
+        <li><a href="{{root}}instructors/">Школа інструкторів {{i:arrow}}</a></li>
+        <li><a href="https://franchize.avtoshkolaantares.ua" rel="noopener">Франшиза {{i:arrow-ur}}</a></li>
+        <li><a href="https://public.avtoshkolaantares.ua" rel="noopener">Публічна інформація {{i:arrow-ur}}</a></li>
+      </ul>
+    </div>
+    <div class="mobile-menu__ctas">
+      <a class="btn btn--primary btn--lg btn--block" href="{{ctaHref}}" data-cta="menu">Записатися до автошколи</a>
+      <a class="btn btn--ghost btn--lg btn--block" href="tel:+380686807070">{{i:phone}} (068) 680-70-70</a>
+    </div>
+    <div class="socials" role="group" aria-label="Соцмережі">{{socials}}</div>
+  </div>
+</nav>
